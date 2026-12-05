@@ -283,6 +283,7 @@ svg { flex-shrink: 0; }
 
 .hero-name {
   font-family: var(--font-display); font-weight: 800;
+  padding-bottom: 5px;
   font-size: clamp(3rem, 8vw, 4.5rem);
   line-height: 1.03; letter-spacing: -0.025em;
 }
