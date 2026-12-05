@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mayank Sharma — Full-Stack Software Developer</title>
+  <meta name="description" content="Software Developer in Jaipur building full-stack web applications with React.js, Redux, Node.js, and Firebase.">
+  <meta property="og:title" content="Mayank Sharma — Full-Stack Software Developer">
+  <meta property="og:description" content="Full-stack developer building internal tools with React.js, Node.js and Firebase.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23fff' stroke='%23C21E56' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#top">Skip to content</a>
+
+  <!-- ==================== TOP NAVIGATION ==================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Mayank Sharma, back to top">
+        <span class="brand-mark">MS</span>
+        <span class="brand-text">
+          <span class="brand-name">Mayank Sharma</span>
+          <span class="brand-sub">Software Developer · Jaipur</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline btn-sm hide-xs" data-resume-open>
+          <svg class="icon icon-berry" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          Résumé
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">Hire / Contact</a>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="icon-lg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <button type="button" class="mobile-resume" data-resume-open>View &amp; download résumé</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero bg-grid">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-main">
+            <div class="status-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span class="status-label">Software Developer · Jaipur, India</span>
+              <span class="status-sep" aria-hidden="true">•</span>
+              <span class="status-open">Open to Full-Stack Roles</span>
+            </div>
+
+            <h1 class="hero-name">Mayank Sharma</h1>
+
+            <p class="hero-lede">
+              Software developer in Jaipur. I build <span class="hl">full-stack web apps with React.js, Redux, Node.js and Firebase</span>, and I care most about turning day-to-day operational problems into tools people actually use.
+            </p>
+
+            <div class="hero-actions">
+              <a href="mailto:mayank24204@gmail.com" class="btn btn-primary btn-lg">
+                <svg class="icon-lg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                Email me
+              </a>
+              <button type="button" class="btn btn-ghost-dark btn-lg" data-resume-open>
+                <svg class="icon-lg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                Download résumé
+              </button>
+              <a href="#projects" class="text-link">
+                Explore work
+                <svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <aside class="snapshot card" aria-labelledby="snapshot-h">
+            <div class="snapshot-head">
+              <div>
+                <span class="eyebrow">Developer Snapshot</span>
+                <h2 id="snapshot-h" class="snapshot-title">What I Bring to a Team</h2>
+              </div>
+              <span class="chip chip-berry">Full-Stack</span>
+            </div>
+
+            <ul class="proof-list">
+              <li>
+                <span class="proof-num">01</span>
+                <div>
+                  <h3>End-to-End Product Delivery</h3>
+                  <p>Built production internal web apps &amp; a full-stack HRMS with role-based auth, payroll, attendance, and automated email workflows.</p>
+                </div>
+              </li>
+              <li>
+                <span class="proof-num">02</span>
+                <div>
+                  <h3>Operations-Informed Engineering</h3>
+                  <p>15+ months coordinating field operations at WeVOIS before transitioning into software development—building interfaces teams actually adopt.</p>
+                </div>
+              </li>
+              <li>
+                <span class="proof-num">03</span>
+                <div>
+                  <h3>Data &amp; Cloud Problem-Solving</h3>
+                  <p>Created bi-directional Firebase RTDB/Cloud Storage migration tools and Python transit analytics models.</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="snapshot-stack">
+              <span class="micro-label">Core Production Stack</span>
+              <ul class="tags tags-sm" aria-label="Core stack">
+                <li>React.js</li><li>Redux</li><li>Node.js</li><li>Express.js</li><li>Firebase</li><li>REST APIs</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Career trajectory -->
+        <div class="trajectory">
+          <div class="trajectory-head">
+            <span class="micro-label">Career &amp; Academic Trajectory</span>
+            <a href="#experience" class="trajectory-jump">Jump to full timeline ↓</a>
+          </div>
+
+          <ol class="line" aria-label="Career so far">
+            <li class="stop">
+              <span class="stop-dot" aria-hidden="true"></span>
+              <div class="stop-body">
+                <time datetime="2022-09">Sep 2022</time>
+                <p class="stop-title">Started B.Tech, CSE</p>
+                <p class="stop-org">SBNITM, Jaipur</p>
+              </div>
+            </li>
+            <li class="stop">
+              <span class="stop-dot" aria-hidden="true"></span>
+              <div class="stop-body">
+                <time datetime="2025-04">Apr 2025</time>
+                <p class="stop-title">Monitoring Executive</p>
+                <p class="stop-org">WeVOIS Labs Pvt Ltd</p>
+              </div>
+            </li>
+            <li class="stop">
+              <span class="stop-dot" aria-hidden="true"></span>
+              <div class="stop-body">
+                <time datetime="2025-06">Jun 2025</time>
+                <p class="stop-title">Data Science Intern</p>
+                <p class="stop-org">Imarticus Learning</p>
+              </div>
+            </li>
+            <li class="stop">
+              <span class="stop-dot" aria-hidden="true"></span>
+              <div class="stop-body">
+                <time datetime="2026-06">Jun 2026</time>
+                <p class="stop-title">Graduated B.Tech</p>
+                <p class="stop-org">Computer Science &amp; Eng.</p>
+              </div>
+            </li>
+            <li class="stop stop-now">
+              <span class="stop-dot" aria-hidden="true"></span>
+              <div class="stop-body">
+                <time datetime="2026-07">Jul 2026 — Present</time>
+                <p class="stop-title">Software Developer Intern</p>
+                <p class="stop-org">WeVOIS Labs Pvt Ltd</p>
+                <span class="here">You are here</span>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section id="projects" class="section" aria-labelledby="proj-h">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow eyebrow-wide">Selected Engineering Work</span>
+            <h2 id="proj-h" class="section-title">Projects built for real workflows</h2>
+          </div>
+          <p class="section-intro">From full-stack enterprise HR operations to cloud migration utilities and urban transit analytics.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Featured: HRMS -->
+          <article class="project-card project-featured card">
+            <div class="featured-visual">
+              <div class="dot-texture" aria-hidden="true"></div>
+              <div class="featured-top">
+                <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="glass-chip"><span class="live-dot is-green" aria-hidden="true"></span>Live · hrms-4dbad.web.app</span>
+              </div>
+
+              <div class="console" aria-hidden="true">
+                <div class="console-head">
+                  <div class="console-brand"><span class="console-logo">HR</span><span>Workforce &amp; Payroll Console</span></div>
+                  <span class="console-badge">RBAC Active</span>
+                </div>
+                <div class="console-stats">
+                  <div><span class="stat-label">Attendance</span><span class="stat-value">Tracked</span></div>
+                  <div><span class="stat-label">Payroll Sync</span><span class="stat-value is-green">Automated</span></div>
+                  <div><span class="stat-label">Onboarding</span><span class="stat-value is-pink">Bulk CSV</span></div>
+                </div>
+                <div class="console-foot"><span>✓ Leave &amp; Task Workflows</span><span>✓ Email Alerts</span></div>
+              </div>
+
+              <div class="featured-bottom">
+                <span>React + Redux + Node + Firebase</span>
+                <span>01 / Featured</span>
+              </div>
+            </div>
+
+            <div class="featured-body">
+              <div class="featured-copy">
+                <div class="featured-meta">
+                  <span class="chip chip-berry">Featured Full-Stack App</span>
+                  <span class="meta-muted">Enterprise Operations</span>
+                </div>
+                <h3 class="project-title project-title-lg">HRMS system</h3>
+                <p class="project-desc">A full-stack HR management platform covering employees, attendance, leave, payroll, salary, tasks, authentication and admin workflows, with role-based access. Includes bulk employee onboarding, spreadsheet exports and automated email workflows.</p>
+              </div>
+              <div class="featured-footer">
+                <ul class="tags" aria-label="Built with">
+                  <li>React.js</li><li>Redux</li><li>Node.js</li><li>Express.js</li><li>Firebase</li><li>REST APIs</li>
+                </ul>
+                <div class="card-link-row">
+                  <div class="link-group">
+                    <a href="https://hrms-4dbad.web.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                      <span class="live-dot" aria-hidden="true"></span>
+                      <span>Live demo</span>
+                      <svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                    </a>
+                    <a href="https://github.com/ketanjangir129-stack/HRMS-System" target="_blank" rel="noopener noreferrer" class="editorial-link">
+                      <span>View code on GitHub</span>
+                      <svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                    </a>
+                  </div>
+                  <span class="mono-muted">End-to-End Architecture</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Firebase migration tool -->
+          <article class="project-card card">
+            <div>
+              <div class="card-banner">
+                <div class="banner-top">
+                  <span class="banner-chip is-amber">Cloud Utility</span>
+                  <span class="banner-index">02 / Data Sync</span>
+                </div>
+                <div class="sync-diagram" aria-hidden="true">
+                  <div class="sync-node"><span class="sync-name is-amber">Firebase RTDB</span><span class="sync-sub">JSON Nodes</span></div>
+                  <div class="sync-arrow"><span>⇄</span><span class="sync-way">2-Way</span></div>
+                  <div class="sync-node"><span class="sync-name is-sky">Cloud Storage</span><span class="sync-sub">Bucket Files</span></div>
+                </div>
+              </div>
+              <div class="card-body">
+                <h3 class="project-title">Firebase data migration tool</h3>
+                <p class="project-desc">A utility that moves data in both directions between Firebase Realtime Database and Cloud Storage, supporting RTDB-to-Storage and Storage-to-RTDB transfers.</p>
+              </div>
+            </div>
+            <div class="card-foot">
+              <ul class="tags" aria-label="Built with">
+                <li>Firebase Realtime Database</li><li>Cloud Storage</li>
+              </ul>
+              <div class="card-link-row">
+                <a href="https://github.com/MayankSharma5905" target="_blank" rel="noopener noreferrer" class="editorial-link">
+                  <span>See my GitHub</span>
+                  <svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Jaipur Metro study -->
+          <article class="project-card card">
+            <div>
+              <div class="card-banner">
+                <div class="banner-top">
+                  <span class="banner-chip is-green">Data Analysis Capstone</span>
+                  <span class="banner-index">03 / Transit Ops</span>
+                </div>
+                <div class="bars-panel" aria-hidden="true">
+                  <div class="bars">
+                    <i style="height:45%;opacity:.4"></i>
+                    <i style="height:68%;opacity:.6"></i>
+                    <i style="height:95%"></i>
+                    <i class="is-green" style="height:82%;opacity:.8"></i>
+                    <i style="height:58%;opacity:.5"></i>
+                    <i class="is-green" style="height:90%"></i>
+                  </div>
+                  <div class="bars-caption"><span>Peak Ridership &amp; Dwell Time Optimization</span><span class="is-green">Jaipur Metro</span></div>
+                </div>
+              </div>
+              <div class="card-body">
+                <h3 class="project-title">Jaipur Metro station efficiency study</h3>
+                <p class="project-desc">A capstone project that collected, cleaned and analyzed station transit data to find ways to run Jaipur Metro stations more efficiently.</p>
+              </div>
+            </div>
+            <div class="card-foot">
+              <ul class="tags" aria-label="Built with">
+                <li>Python</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>MySQL</li>
+              </ul>
+              <div class="card-link-row">
+                <a href="https://github.com/MayankSharma5905/jaipur_metro_database" target="_blank" rel="noopener noreferrer" class="editorial-link">
+                  <span>View code on GitHub</span>
+                  <svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE ==================== -->
+    <section id="experience" class="section section-tint" aria-labelledby="exp-h">
+      <div class="container">
+        <div class="split-head">
+          <div>
+            <span class="eyebrow eyebrow-wide">Career &amp; Education</span>
+            <h2 id="exp-h" class="section-title">Experience</h2>
+          </div>
+          <p class="section-intro">A progression from coordinating live field operations and data quality to engineering full-stack internal web applications in React, Redux, and Node.js.</p>
+        </div>
+
+        <div class="exp-list">
+          <div class="exp-row">
+            <div class="exp-meta">
+              <span class="date-pill is-active">July 2026 — Present</span>
+              <p class="exp-org">WeVOIS Labs Pvt Ltd</p>
+              <p class="exp-area">Full-Stack Engineering</p>
+            </div>
+            <div class="exp-rail">
+              <article class="exp-card card">
+                <div class="exp-card-head">
+                  <h3>Software Developer Intern</h3>
+                  <span class="chip chip-berry">Current Role</span>
+                </div>
+                <ul class="bullets">
+                  <li>Turn business requirements into reusable React.js interfaces and service modules for internal web applications.</li>
+                  <li>Build frontend features with JavaScript, React.js and Redux, wired to backend application logic.</li>
+                  <li>Write backend APIs and server-side features with Node.js and Express.js.</li>
+                  <li>Work across several internal projects, improving usability and maintaining existing features.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <div class="exp-row">
+            <div class="exp-meta">
+              <span class="date-pill">April 2025 — July 2026</span>
+              <p class="exp-org">WeVOIS Labs Pvt Ltd</p>
+              <p class="exp-area">Field Operations &amp; Data Quality</p>
+            </div>
+            <div class="exp-rail">
+              <article class="exp-card card">
+                <h3>Monitoring Executive</h3>
+                <ul class="bullets">
+                  <li>Coordinated daily field-executive activity and monitored survey progress so tasks finished on time and accurately.</li>
+                  <li>Maintained and reviewed operational datasets in Excel and Google Sheets, using formulas, filters and conditional formatting to catch data issues.</li>
+                  <li>Tracked task status and flagged execution gaps for follow-up and daily decisions.</li>
+                </ul>
+                <blockquote class="pull-quote">
+                  <p>“This is where I learned what operations teams need from software, which now shapes how I build it.”</p>
+                </blockquote>
+              </article>
+            </div>
+          </div>
+
+          <div class="exp-row">
+            <div class="exp-meta">
+              <span class="date-pill">June 2025 — July 2025</span>
+              <p class="exp-org">Imarticus Learning</p>
+              <p class="exp-area">Data Analytics</p>
+            </div>
+            <div class="exp-rail">
+              <article class="exp-card card">
+                <h3>Data Science &amp; Analytics Intern</h3>
+                <ul class="bullets">
+                  <li>Processed and explored datasets with Python, Pandas and NumPy to find patterns and prepare data for analysis.</li>
+                  <li>Built visualizations with Matplotlib and queried structured data with SQL.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <div class="exp-row">
+            <div class="exp-meta">
+              <span class="date-pill">September 2022 — June 2026</span>
+              <p class="exp-org">SBNITM, Jaipur</p>
+              <p class="exp-area">Undergraduate Degree</p>
+            </div>
+            <div class="exp-rail">
+              <article class="exp-card card">
+                <span class="eyebrow is-sky">Education</span>
+                <h3 class="edu-title">B.Tech, Computer Science and Engineering</h3>
+                <p class="edu-school">Shri Bhawani Niketan Institute of Technology and Management, Jaipur</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section id="skills" class="section" aria-labelledby="skills-h">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow eyebrow-wide">Technical Stack</span>
+            <h2 id="skills-h" class="section-title">Grouped skills &amp; tools</h2>
+          </div>
+          <p class="section-intro">Organized across the full application lifecycle—from responsive React frontends to Node APIs, cloud databases, and data pipelines.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card card span-3">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon-lg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></span>
+              <div><h3>Frontend</h3><p>Interactive UI &amp; State Management</p></div>
+            </div>
+            <ul class="skill-tags"><li>JavaScript (ES6+)</li><li>React.js</li><li>Redux</li><li>HTML5</li><li>CSS3</li></ul>
+          </div>
+
+          <div class="skill-card card span-3">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon-lg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"/></svg></span>
+              <div><h3>Backend and APIs</h3><p>Server Architecture &amp; File Handling</p></div>
+            </div>
+            <ul class="skill-tags"><li>Node.js</li><li>Express.js</li><li>RESTful APIs</li><li>Multer</li></ul>
+          </div>
+
+          <div class="skill-card card span-2">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon-lg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/></svg></span>
+              <div><h3>Databases &amp; Cloud</h3><p>Realtime &amp; Relational Stores</p></div>
+            </div>
+            <ul class="skill-tags"><li>Firebase Realtime Database</li><li>MongoDB</li><li>MySQL</li></ul>
+          </div>
+
+          <div class="skill-card card span-2">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon-lg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg></span>
+              <div><h3>Data Analysis</h3><p>Cleaning &amp; Visualization</p></div>
+            </div>
+            <ul class="skill-tags"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li></ul>
+          </div>
+
+          <div class="skill-card card span-2">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon-lg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg></span>
+              <div><h3>Tools &amp; Workflow</h3><p>Version Control &amp; Ops</p></div>
+            </div>
+            <ul class="skill-tags"><li>Git</li><li>GitHub</li><li>Postman</li><li>VS Code</li><li>Excel</li><li>Google Sheets</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact" class="contact" aria-labelledby="contact-h">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="container contact-inner">
+        <div class="contact-intro">
+          <div class="avail-pill">
+            <span class="avail-dot" aria-hidden="true"></span>
+            <span>Available for Full-Time &amp; Freelance Opportunities</span>
+          </div>
+          <h2 id="contact-h" class="contact-title">Let’s work together.</h2>
+          <p class="contact-lede">I’m open to full-stack software developer roles and freelance projects. The fastest way to reach me is email.</p>
+        </div>
+
+        <div class="contact-row">
+          <div>
+            <span class="contact-label">Direct Email</span>
+            <div class="email-row">
+              <a href="mailto:mayank24204@gmail.com" class="big-email">mayank24204@gmail.com</a>
+              <button type="button" id="copy-email-btn" class="copy-btn" data-email="mayank24204@gmail.com">
+                <svg class="icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                <span id="copy-email-label" aria-live="polite">Copy email</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a href="https://www.linkedin.com/in/mayank-sharma24/" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-lg">
+              <span>LinkedIn</span>
+              <svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+            </a>
+            <a href="https://github.com/MayankSharma5905" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-lg">
+              <span>GitHub</span>
+              <svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <footer class="foot">
+          <p>© 2026 Mayank Sharma · Software Developer in Jaipur, India.</p>
+          <a href="#top" class="back-top">Back to top ↑</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== RÉSUMÉ MODAL (PRINT / SAVE AS PDF) ==================== -->
+  <div id="resume-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-toolbar no-print">
+        <span id="resume-modal-title" class="modal-title">Mayank Sharma — Résumé Preview</span>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary btn-xs" id="print-resume">
+            <svg class="icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+            Print / Save PDF
+          </button>
+          <button type="button" class="modal-close" data-resume-close aria-label="Close résumé preview">
+            <svg class="icon-lg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="resume-printable" class="resume">
+        <div class="resume-head">
+          <div>
+            <h2>Mayank Sharma</h2>
+            <p class="resume-role">Software Developer · Full-Stack Web Applications</p>
+          </div>
+          <div class="resume-contact">
+            <p>Jaipur, Rajasthan, India</p>
+            <p>mayank24204@gmail.com</p>
+            <p>linkedin.com/in/mayank-sharma24</p>
+            <p>github.com/MayankSharma5905</p>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="resume-h">Summary</h3>
+          <p>Software developer in Jaipur building full-stack web applications with React.js, Redux, Node.js, and Firebase. Experienced in turning day-to-day operational problems into reliable internal tools people actually use.</p>
+        </div>
+
+        <div>
+          <h3 class="resume-h">Experience</h3>
+          <div class="resume-jobs">
+            <div>
+              <div class="resume-job-head"><span>Software Developer Intern — WeVOIS Labs Pvt Ltd</span><span class="resume-date">Jul 2026 – Present</span></div>
+              <ul>
+                <li>Turn business requirements into reusable React.js interfaces and service modules for internal web applications.</li>
+                <li>Build frontend features with JavaScript, React.js, and Redux, wired to Node.js and Express.js backend APIs.</li>
+              </ul>
+            </div>
+            <div>
+              <div class="resume-job-head"><span>Monitoring Executive — WeVOIS Labs Pvt Ltd</span><span class="resume-date">Apr 2025 – Jul 2026</span></div>
+              <ul>
+                <li>Coordinated daily field-executive activity, reviewed operational datasets in Excel &amp; Google Sheets, and flagged execution gaps.</li>
+              </ul>
+            </div>
+            <div>
+              <div class="resume-job-head"><span>Data Science &amp; Analytics Intern — Imarticus Learning</span><span class="resume-date">Jun 2025 – Jul 2025</span></div>
+              <ul>
+                <li>Processed datasets using Python, Pandas, NumPy, Matplotlib, and SQL.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="resume-h">Key Projects</h3>
+          <div class="resume-projects">
+            <p><strong>HRMS System:</strong> Full-stack HR platform (React, Redux, Node.js, Express, Firebase) with RBAC, attendance, payroll, bulk onboarding, and email workflows. Live: hrms-4dbad.web.app</p>
+            <p><strong>Firebase Data Migration Tool:</strong> Two-way data sync utility between Firebase Realtime Database and Cloud Storage.</p>
+            <p><strong>Jaipur Metro Station Efficiency Study:</strong> Transit operations analysis using Python, Pandas, NumPy, Matplotlib, and MySQL.</p>
+          </div>
+        </div>
+
+        <div class="resume-bottom">
+          <div>
+            <h3 class="resume-h">Education</h3>
+            <p><strong>B.Tech, Computer Science &amp; Engineering</strong></p>
+            <p class="resume-muted">SBNITM, Jaipur (Sep 2022 – Jun 2026)</p>
+          </div>
+          <div>
+            <h3 class="resume-h">Core Skills</h3>
+            <p>React.js, Redux, JavaScript (ES6+), Node.js, Express.js, Firebase, MongoDB, MySQL, Python, Git</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
