@@ -283,7 +283,7 @@ svg { flex-shrink: 0; }
 
 .hero-name {
   font-family: var(--font-display); font-weight: 800;
-  padding-bottom: 10px;
+  padding-bottom:2px;
   font-size: clamp(3rem, 8vw, 4.5rem);
   line-height: 1.03; letter-spacing: -0.025em;
 }
@@ -587,6 +587,25 @@ svg { flex-shrink: 0; }
 .featured-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.625rem; }
 .featured-footer { padding-top: 0.5rem; display: grid; gap: 1.5rem; }
 .featured-footer .card-link-row { padding-top: 0.5rem; }
+
+/* Project screenshots */
+.featured-shot { display: block; max-width: 26rem; margin: 1.5rem auto; }
+.featured-shot img, .shot-strip img {
+  display: block; width: 100%; height: auto;
+  border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 0.75rem;
+}
+.shot-strip {
+  grid-column: 1 / -1;
+  margin: 0; padding: 1.5rem; list-style: none;
+  display: flex; flex-wrap: wrap; gap: 1rem;
+  background: var(--ink-950);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+/* Growing by aspect ratio keeps every shot in a row the same height */
+.shot-strip li { flex: var(--ratio) 1 0; min-width: 0; }
+.shot-strip span { display: block; margin-top: 0.625rem; font-size: 0.75rem; color: var(--slate-300); }
+@media (max-width: 767px) { .shot-strip .shot-wide { flex-basis: 100%; } }
+@media (min-width: 640px) { .shot-strip { padding: 2rem; } }
 
 /* Standard project cards */
 .card-banner {
